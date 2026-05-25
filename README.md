@@ -17,7 +17,7 @@ Barang4    50        3
 Barang5    35        7
 
 # Metode yang Digunakan
-Seleksi: Roullete Wheele Solution
+Seleksi: Roullete Wheele Selection
 Crossover: Two Point Crossover
 Mutasi: Inversion Mutation
 
